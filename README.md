@@ -1,2 +1,5 @@
 # geoparc-qgis
-qgis projects for geoparc
+
+QGIS projects for:
+- https://github.com/geraldo/geoparc-turisme/
+- https://github.com/geraldo/geoparc-planejament/
